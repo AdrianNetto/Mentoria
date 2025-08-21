@@ -115,26 +115,28 @@ export default function Home() {
               </CardTitle>
             </CardHeader>
             <CardContent>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-accent">4</div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {/* Mesas */}
+                <div className="flex flex-col items-center">
+                  <Users className="h-6 w-6 text-accent mb-2" />
+                  <div className="text-3xl font-bold text-foreground">4</div>
                   <div className="text-sm text-muted-foreground">Mesas</div>
                 </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-accent">76</div>
+
+                {/* Contribuições */}
+                <div className="flex flex-col items-center">
+                  <MessageSquare className="h-6 w-6 text-accent mb-2" />
+                  <div className="text-3xl font-bold text-foreground">76</div>
                   <div className="text-sm text-muted-foreground">
                     Contribuições
                   </div>
                 </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-accent">2025</div>
+
+                {/* Ano */}
+                <div className="flex flex-col items-center">
+                  <GraduationCap className="h-6 w-6 text-accent mb-2" />
+                  <div className="text-3xl font-bold text-foreground">2025</div>
                   <div className="text-sm text-muted-foreground">Ano</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-accent">UniSenai</div>
-                  <div className="text-sm text-muted-foreground">
-                    Instituição
-                  </div>
                 </div>
               </div>
             </CardContent>
@@ -144,38 +146,38 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-border bg-card mt-16">
-  <div className="container mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
-    {/* Institucional */}
-    <p className="text-muted-foreground text-sm">
-      © 2025 UniSenai PR — Programa de Mentoria
-    </p>
+        <div className="container mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          {/* Institucional */}
+          <p className="text-muted-foreground text-sm">
+            © 2025 UniSenai PR — Programa de Mentoria
+          </p>
 
-    {/* Dev credits */}
-    <div className="flex items-center gap-2 text-sm text-muted-foreground">
-      <span className="flex items-center gap-1">
-        <span className="text-xs">🚀</span>
-        Desenvolvido por
-      </span>
-      <Link
-        href="https://github.com/AdrianNetto"
-        target="_blank"
-        className="flex items-center gap-1 underline decoration-dotted hover:text-accent transition-colors"
-      >
-        <Linkedin className="h-4 w-4" />
-        Adrian
-      </Link>
-      <span>&</span>
-      <Link
-        href="https://github.com/caieteC137"
-        target="_blank"
-        className="flex items-center gap-1 underline decoration-dotted hover:text-accent transition-colors"
-      >
-        <Linkedin className="h-4 w-4" />
-        Caio
-      </Link>
-    </div>
-  </div>
-</footer>
+          {/* Dev credits */}
+          <div className="flex items-center gap-2 text-sm text-muted-foreground">
+            <span className="flex items-center gap-1">
+              <span className="text-xs">🚀</span>
+              Desenvolvido por
+            </span>
+            <Link
+              href="https://github.com/AdrianNetto"
+              target="_blank"
+              className="flex items-center gap-1 underline decoration-dotted hover:text-accent transition-colors"
+            >
+              <Linkedin className="h-4 w-4" />
+              Adrian
+            </Link>
+            <span>&</span>
+            <Link
+              href="https://github.com/caieteC137"
+              target="_blank"
+              className="flex items-center gap-1 underline decoration-dotted hover:text-accent transition-colors"
+            >
+              <Linkedin className="h-4 w-4" />
+              Caio
+            </Link>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
